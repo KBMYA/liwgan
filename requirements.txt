@@ -1,0 +1,4 @@
+lightweight-gan
+pytorch-fid
+pandas
+matplotlib
